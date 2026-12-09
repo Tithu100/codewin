@@ -1,4 +1,4 @@
 Hello Codiwi!
 
-This is my first synchronization test.
-Testing real-time folder synchronization.
+Testing version 2.
+Checking whether edits synchronize automatically.
