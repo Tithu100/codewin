@@ -1,0 +1,4 @@
+Hello Codiwi!
+
+This is my first synchronization test.
+Testing real-time folder synchronization.
